@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/React-Project/static/css/main.1ede2d3f.css",
+    "main.js": "/React-Project/static/js/main.e563604f.js",
+    "static/media/welcome.png": "/React-Project/static/media/welcome.86c40484654962255fca.png",
+    "index.html": "/React-Project/index.html",
+    "main.1ede2d3f.css.map": "/React-Project/static/css/main.1ede2d3f.css.map",
+    "main.e563604f.js.map": "/React-Project/static/js/main.e563604f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1ede2d3f.css",
+    "static/js/main.e563604f.js"
+  ]
+}
