@@ -1,0 +1,78 @@
+
+
+/* overlay */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 120;
+  backdrop-filter: blur(2px);
+}
+
+/* modal desktop */
+.modal {
+  background-color: #FFFFFF;
+  width: 700px;
+  height: 250px;
+  border-radius: 12px;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  box-sizing: border-box;
+}
+
+.modal h3 { font-size: 20px; margin-bottom: 16px; }
+
+.formRow { display: flex; align-items: center; margin-bottom: 18px; }
+
+.modal label { font-size: 16px; font-weight: 600; width: 140px; }
+
+.modal input {
+  width: 100%;
+  max-width: 420px;
+  height: 44px;
+  border-radius: 18px;
+  border: 1px solid #FFFFFF;
+  padding: 0 12px;
+  font-size: 15px;
+  outline: none;
+}
+
+.colorOptions { display: flex; align-items: center; gap: 12px; }
+
+.colorCircle { width: 36px; height: 36px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.14s ease, border 0.14s; }
+.colorCircle:hover { transform: scale(1.08); }
+.colorCircle.selected { border: 3px solid #001f8b; }
+
+.modalActions { display: flex; justify-content: flex-end; margin-top: 6px; }
+
+.createBtn { background-color: #001f8b; color: #FFFFFF; border: none; border-radius: 8px; padding: 8px 24px; font-size: 15px; cursor: pointer; }
+.createBtn:disabled { background-color: #FFFFFF; color: #ABABAB; cursor: not-allowed; }
+
+/* MOBILE modal exact size */
+@media (max-width: 480px) {
+  .modal {
+    width: 384px;
+    height: 280px;
+    padding: 14px;
+    border-radius: 10px;
+  }
+
+  .modal h3 { font-size: 20px; margin-bottom: 10px; }
+
+  .formRow { flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 10px; }
+  .modal label { width: auto; font-size: 13px; margin-top: 20px; }
+  .modal input { height: 30px; font-size: 13px; border-radius: 8px; width: auto;margin-left: 100px;margin-top: -30px; }
+  .colorCircle { width: 17px; height: 17px;margin-top: -30px; justify-content: flex-end;}
+  .colorCircle:first-child {
+    margin-left: 100px; 
+  }
+  .createBtn { width: 50%; padding: 8px 0; font-size: 14px; margin-right: 90px; margin-left: 15px; }
+}
